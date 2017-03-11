@@ -1,12 +1,19 @@
 # Unfolder Wiki
 
-**UnFolder Platform: Windows**
+**Target Platform:** Windows
 
-I am writing UnFolder because I've imported pictures from many cameras over the years into an external drive.  The pictures are disorganized into multitudinous folders.  In some places, there is one folder per date!  How annoying.
+**Author:** Shaun Merrill, Seattle-area programmer
 
-## Use Cases:
+**Dev Environment:** Visual Studio 2015
 
-### Unload a single folder
+---
+
+## Problem:
+I have imported pictures from many cameras over the years into an external drive.  The pictures are disorganized into multitudinous folders.  In some places, there is one folder per date!  How annoying.
+
+## Solution:
+
+### Use Case 1: Unload a single folder
 1. Right-mouse Folder A, which contains media files.
 2. Choose _**UnFolder**_ from the shortcut menu.
 
@@ -14,7 +21,7 @@ I am writing UnFolder because I've imported pictures from many cameras over the 
 1. All files and folders within Folder A will be moved to the parent folder (the one which contains Folder A).
 2. Folder A will be deleted if it is empty.
 
-### Unload a folder tree
+### Use Case 2: Unload a folder tree
 1. Right-mouse a folder containing media files.
 2. Choose _**UnFolder All**_ from the shortcut menu.
 
